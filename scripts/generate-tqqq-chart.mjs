@@ -6,10 +6,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 
 const root = path.dirname(fileURLToPath(import.meta.url));
-const outFile =
-  process.env.GITHUB_ACTIONS === "true"
-    ? "/tmp/isiboss-bake/data/tqqq-chart.json"
-    : path.join(root, "..", "data", "tqqq-chart.json");
+const outFile = path.join(root, "..", "data", "tqqq-chart.json");
 
 const URLS = [
   "https://query1.finance.yahoo.com/v8/finance/chart/TQQQ?interval=1d&range=2y",
