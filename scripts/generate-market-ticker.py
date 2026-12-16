@@ -7,7 +7,6 @@
 from __future__ import annotations
 
 import json
-import os
 import sys
 import time
 import urllib.error
@@ -25,11 +24,7 @@ except ImportError:
 
 KST = ZoneInfo("Asia/Seoul")
 ROOT = Path(__file__).resolve().parent.parent
-# GitHub Actions에서는 작업 트리를 건드리지 않도록 임시 폴더에 쓴다.
-# (바뀐 파일이 남아 있으면 워크플로의 gh-pages checkout이 거부된다)
-BAKE_ROOT = Path("/tmp/isiboss-bake") if os.environ.get("GITHUB_ACTIONS") == "true" else ROOT
-OUT_FILE = BAKE_ROOT / "data" / "market-ticker.json"
-PREV_FILE = ROOT / "data" / "market-ticker.json"
+OUT_FILE = ROOT / "data" / "market-ticker.json"
 
 SYMBOL_KOSPI = "^KS11"
 SYMBOL_NASDAQ = "^IXIC"
@@ -148,10 +143,10 @@ def fetch_yahoo_chart(symbol: str) -> dict:
 
 
 def load_existing() -> dict:
-    if not PREV_FILE.exists():
+    if not OUT_FILE.exists():
         return {}
     try:
-        return json.loads(PREV_FILE.read_text(encoding="utf-8")).get("quotes") or {}
+        return json.loads(OUT_FILE.read_text(encoding="utf-8")).get("quotes") or {}
     except Exception:
         return {}
 

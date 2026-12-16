@@ -6,7 +6,6 @@ PyKRX (KRX 공개 시세) — API 키 불필요
 from __future__ import annotations
 
 import json
-import os
 import sys
 import time
 from datetime import datetime, timedelta
@@ -21,10 +20,7 @@ except ImportError:
 
 KST = ZoneInfo("Asia/Seoul")
 ROOT = Path(__file__).resolve().parent.parent
-# GitHub Actions에서는 작업 트리를 건드리지 않도록 임시 폴더에 쓴다
-BAKE_ROOT = Path("/tmp/isiboss-bake/semi") if os.environ.get("GITHUB_ACTIONS") == "true" else ROOT / "public" / "data"
-OUT_DIR = BAKE_ROOT
-PREV_DIR = ROOT / "public" / "data"
+OUT_DIR = ROOT / "public" / "data"
 
 # symbol(웹 키) → 종목코드
 SYMBOLS = [
@@ -129,7 +125,7 @@ def write_symbol(symbol: str, code: str) -> None:
             f"close={last['close']}, source=pykrx)"
         )
     except Exception as e:
-        if (PREV_DIR / f"{symbol}.json").exists():
+        if out.exists():
             print(f"[warn] {symbol} bake 실패 — 기존 JSON 유지: {e}", file=sys.stderr)
             return
         raise
