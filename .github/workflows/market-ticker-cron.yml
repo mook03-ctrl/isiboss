@@ -2,7 +2,7 @@ name: Refresh market data
 
 on:
   schedule:
-    - cron: "5,35 * * * *"
+    - cron: "5 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -60,6 +60,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin gh-pages
+          git stash -u
           git checkout gh-pages
           mkdir -p data semiconductor-stock/data capital-flow/data
           cp -f /tmp/isiboss-bake/data/market-ticker.json data/ 2>/dev/null || true
