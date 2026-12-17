@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>사이트 소개 | angrywork.com</title>
+  <meta name="description" content="angrywork.com은 직장 스트레스 해소 웹게임 5종과 삼성전자·SK하이닉스 시세, 반도체·자본 흐름 대시보드를 무료로 제공하는 개인 운영 사이트입니다. 무엇이 있고 데이터는 어디서 오는지 소개합니다." />
+  <link rel="canonical" href="https://angrywork.com/about/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="angrywork.com" />
+  <meta property="og:title" content="사이트 소개 | angrywork.com" />
+  <meta property="og:url" content="https://angrywork.com/about/" />
+  <link rel="icon" href="/assets/boss-back.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jua&family=Nanum+Pen+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/legal.css" />
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <a class="brand" href="/">angrywork.com · 다 때려쳐 @office</a>
+      <h1>사이트 소개</h1>
+      <p class="updated">최종 정리: 2026년 12월 17일</p>
+    </header>
+
+    <p>angrywork.com은 회사에서 쌓인 걸 게임으로 풀고, 퇴근 전에 시세 한 줄 확인하고 가는 곳입니다. 설치도 회원 가입도 없이 브라우저에서 바로 열립니다. 개인 개발자 <strong>mook</strong>이 만들고 혼자 운영합니다.</p>
+
+    <h2>게임 5종</h2>
+    <ul>
+      <li><strong>다 때려쳐 @office</strong> — 사무실 책상에서 수첩·물컵·모니터를 던지고, 책상을 엎고, 소리를 지르는 손그림 감성 스트레스 해소 게임입니다.</li>
+      <li><strong>The Stickman Fight</strong> — 터치로 이동·점프·공격·기술을 쓰는 막대 인간 액션 게임. 주인공을 골라 챕터를 진행합니다.</li>
+      <li><strong>COSMIC CIPHER: ALIEN DEFENSE</strong> — 외계인이 두른 '보호막 수'의 합을 맞춰 양자 포를 쏘는 퍼즐 슈팅. 암산이 손끝에서 필요해집니다.</li>
+      <li><strong>Quiz Dash</strong> — 문제를 고르며 달리는 네온 러닝 게임. 수학·영어·상식 관문을 통과하고 기록을 남깁니다.</li>
+      <li><strong>The Seed of Seocho</strong> — 길에서 주운 씨앗이 아파트만큼 자라 나무 괴물이 된 이야기. Jaden과 Hyo 중 하나를 골라 건물을 오르며 싸웁니다.</li>
+      <li><strong>Gangnam Smash</strong> — 강남역 사거리와 오피스 빌딩을 3D로 부수며 노는 파괴 게임. 실제 지도 데이터를 바탕으로 건물을 세웁니다.</li>
+    </ul>
+
+    <h2>시세·투자 참고 도구</h2>
+    <ul>
+      <li><strong>시세 포스트잇</strong> — 코스피, 삼성전자, SK하이닉스, 나스닥, 원달러 환율을 한 화면에 모아 보여 줍니다. 한국 지수·종목은 PyKRX, 해외 지수·환율은 Yahoo 차트 API에서 받아 매시간 5분에 갱신합니다.</li>
+      <li><strong>삼성전자·SK하이닉스 대시보드</strong> — 두 종목의 차트와 함께 거래량·변동성 등으로 계산한 '매수 신뢰도' 참고 지표를 보여 줍니다.</li>
+      <li><strong>자본 흐름</strong> — 안전자산·암호화폐·섹터 ETF의 달러 거래량 비중을 100%로 정규화해 어디로 돈이 몰리는지 보여 주고, 반도체(SMH) 흐름을 따로 짚어 줍니다.</li>
+    </ul>
+
+    <div class="note">시세·지표는 공개 데이터를 그대로 옮겨 온 <strong>정보·참고용</strong>입니다. 투자 권유가 아니고, 이 화면을 보고 내린 투자 판단과 그 결과에 대한 책임은 투자자 본인에게 있습니다. 데이터가 지연되거나 비어 있을 수 있으니 실제 주문 전에는 증권사 화면에서 다시 확인하세요.</div>
+
+    <h2>운영 방식</h2>
+    <p>사이트는 GitHub Pages(정적 파일)로 제공되고, 시세 데이터는 GitHub Actions가 주기적으로 받아 JSON 파일로 쌓아 둡니다. 그래서 접속자가 몰려도 느려지지 않고, 개인정보를 받을 서버도 두지 않습니다. 게임 기록·즐겨찾기 같은 설정은 이용자 브라우저(localStorage)에만 저장됩니다.</p>
+    <p>운영 비용을 조금 나누기 위해 화면 일부에 광고를 싣습니다. 광고와 쿠키에 대한 내용은 <a href="/privacy/">개인정보처리방침</a>에 적어 두었습니다.</p>
+
+    <h2>함께 보면 좋은 문서</h2>
+    <ul>
+      <li><a href="/privacy/">개인정보처리방침</a> — 저장되는 것과 저장되지 않는 것</li>
+      <li><a href="/terms/">이용약관</a> — 서비스 이용에 대한 약속</li>
+      <li><a href="/contact/">문의</a> — 오류 제보, 정정 요청</li>
+    </ul>
+
+    <a class="cta" href="/">angrywork.com 열기</a>
+
+    <footer class="doc-footer">
+      Copyright 2026 angrywork.com (v0.6 by mook)
+      <nav>
+        <a href="/about/">사이트 소개</a>
+        <a href="/privacy/">개인정보처리방침</a>
+        <a href="/terms/">이용약관</a>
+        <a href="/contact/">문의</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>

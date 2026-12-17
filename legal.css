@@ -1,0 +1,165 @@
+:root {
+    --ink: #24170f;
+    --ink-soft: #5b4b3d;
+    --paper: #f6f1e6;
+    --line: #d8cbb6;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Jua', 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.8;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    padding: 2rem 1rem 4rem;
+    display: flex;
+    justify-content: center;
+}
+
+.doc {
+    width: 100%;
+    max-width: 720px;
+    background: #fffdf7;
+    border: 2px solid var(--ink);
+    border-radius: 18px 14px 20px 12px;
+    box-shadow: 4px 5px 0 rgba(36, 23, 15, 0.18);
+    padding: 1.75rem 1.4rem 2.25rem;
+}
+
+@media (min-width: 640px) {
+    .doc {
+        padding: 2.75rem 2.4rem;
+    }
+}
+
+.doc-header {
+    border-bottom: 2px dashed var(--line);
+    padding-bottom: 1.1rem;
+    margin-bottom: 1.6rem;
+}
+
+.doc-header .brand {
+    display: inline-block;
+    font-size: 0.82rem;
+    color: var(--ink-soft);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+}
+
+.doc-header h1 {
+    font-size: 1.55rem;
+    line-height: 1.4;
+    margin-top: 0.4rem;
+}
+
+.doc-header .updated {
+    font-size: 0.78rem;
+    color: var(--ink-soft);
+    margin-top: 0.35rem;
+}
+
+h2 {
+    font-size: 1.08rem;
+    margin: 1.9rem 0 0.5rem;
+}
+
+h3 {
+    font-size: 0.96rem;
+    margin: 1.3rem 0 0.3rem;
+}
+
+p, li {
+    font-size: 0.93rem;
+    color: #2b1e15;
+}
+
+p + p {
+    margin-top: 0.65rem;
+}
+
+ul, ol {
+    margin: 0.45rem 0 0.45rem 1.15rem;
+}
+
+li + li {
+    margin-top: 0.28rem;
+}
+
+a {
+    color: #8a4b1f;
+}
+
+.note {
+    background: #fdf3d7;
+    border: 2px solid #e7cf94;
+    border-radius: 12px 10px 14px 9px;
+    padding: 0.85rem 1rem;
+    margin: 1rem 0;
+    font-size: 0.89rem;
+    color: #5b4419;
+    font-family: 'Nanum Pen Script', 'Jua', sans-serif;
+    line-height: 1.7;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    margin: 0.7rem 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+}
+
+th, td {
+    border: 1px solid var(--line);
+    padding: 0.5rem 0.65rem;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #f6efdf;
+    white-space: nowrap;
+}
+
+.doc-footer {
+    border-top: 2px dashed var(--line);
+    margin-top: 2.2rem;
+    padding-top: 1.1rem;
+    font-size: 0.78rem;
+    color: var(--ink-soft);
+    text-align: center;
+}
+
+.doc-footer nav {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 0.45rem;
+}
+
+.doc-footer nav a {
+    color: var(--ink-soft);
+    text-decoration: underline;
+}
+
+.cta {
+    display: inline-block;
+    margin-top: 1.1rem;
+    background: var(--ink);
+    color: #fff8e8;
+    text-decoration: none;
+    padding: 0.7rem 1.25rem;
+    border-radius: 999px;
+    font-size: 0.9rem;
+}
