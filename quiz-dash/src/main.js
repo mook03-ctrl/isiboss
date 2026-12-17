@@ -12,7 +12,6 @@ window.QuizDash = {
 const RANK_KEY = "quizdash_rank_v1";
 const NAME_KEY = "quizdash_player_name";
 const SOUND_KEY = "quizdash_sound";
-const BOARD_URL = "https://crudcrud.com/api/efc52c338c4d4a82b36c8a3100b124e9/quizdash/6ad627fdf4dd0003e8b3a339";
 
 const $ = (id) => document.getElementById(id);
 
@@ -61,76 +60,32 @@ function writeLocal(list) {
   catch (err) { /* private mode */ }
 }
 
-function mergeRanks(a, b) {
-  return normalize(a.concat(b));
+function addRank(list, entry) {
+  return normalize(entry ? list.concat([entry]) : list);
 }
 
 let ranks = readLocal();
-let offline = false;
 let playing = false;
 let over = false;
 let game = null;
 
-async function pullRanks() {
-  const response = await fetch(BOARD_URL, { cache: "no-store" });
-  if (!response.ok) throw new Error("rank");
-  const doc = await response.json();
-  const remote = normalize(doc && doc.scores);
-  ranks = mergeRanks(remote, readLocal());
-  writeLocal(ranks);
-  offline = false;
-  return ranks;
-}
-
-async function pushRanks(list) {
-  const response = await fetch(BOARD_URL, {
-    method: "PUT",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ name: "QUIZDASH_BOARD", scores: normalize(list) }),
-  });
-  if (!response.ok) throw new Error("save");
-}
-
-async function refreshRanks() {
-  try {
-    await pullRanks();
-  } catch (err) {
-    offline = true;
-    ranks = readLocal();
-  }
+function refreshRanks() {
+  ranks = readLocal();
   paintRanks();
 }
 
-async function submitRank(entry) {
-  if (!entry || entry.score <= 0) return { list: ranks, kept: false, offline: false };
-  ranks = mergeRanks(readLocal(), [entry]);
+function submitRank(entry) {
+  if (!entry || entry.score <= 0) return { list: ranks, kept: false };
+  ranks = addRank(readLocal(), entry);
   writeLocal(ranks);
-  paintRanks();
-  try {
-    const remote = await pullRanks();
-    ranks = mergeRanks(remote, [entry]);
-    writeLocal(ranks);
-    await pushRanks(ranks);
-    offline = false;
-  } catch (err) {
-    try {
-      await pushRanks(mergeRanks(readLocal(), [entry]));
-      ranks = mergeRanks(readLocal(), [entry]);
-      offline = false;
-    } catch (again) {
-      offline = true;
-      ranks = mergeRanks(readLocal(), [entry]);
-      writeLocal(ranks);
-    }
-  }
   paintRanks();
   const kept = ranks.some((row) => row.ts === entry.ts && row.score === entry.score);
-  return { list: ranks, kept, offline };
+  return { list: ranks, kept };
 }
 
 function paintRanks() {
   const note = $("rank-note");
-  note.textContent = offline ? "오프라인 · 이 기기의 TOP 10" : "공용 TOP 10 · 이 기기 기록과 합산";
+  note.textContent = "이 기기의 TOP 10 · 기록은 이 브라우저에만 저장되고 어디로도 보내지 않습니다";
   const best = ranks[0] ? ranks[0].score : 0;
   $("best-line").textContent = "BEST  " + money(best);
   const preview = $("preview-list");
@@ -267,7 +222,7 @@ function showQuestion(q) {
   $("status-banner").classList.add("hidden");
 }
 
-async function showOver(entry) {
+function showOver(entry) {
   over = true;
   playing = false;
   window.QuizDash.latest = entry;
@@ -277,14 +232,13 @@ async function showOver(entry) {
   $("screen-over").classList.remove("hidden");
   $("q-card").classList.add("hidden");
   $("status-banner").classList.add("hidden");
-  const result = await submitRank(entry);
+  const result = submitRank(entry);
   const place = result.list.findIndex((row) => row.ts === entry.ts && row.score === entry.score);
   $("over-rank").textContent = entry.score <= 0
-    ? "점수를 내면 랭킹에 오릅니다"
+    ? "점수를 내면 이 기기 기록에 남습니다"
     : place >= 0
-      ? "랭킹 " + (place + 1) + "위"
-      : "TOP 10 밖입니다";
-  if (result.offline) $("over-rank").textContent += " · 오프라인 저장";
+      ? "이 기기 기록 " + (place + 1) + "위"
+      : "이 기기 TOP 10 밖입니다";
 }
 
 function boot() {

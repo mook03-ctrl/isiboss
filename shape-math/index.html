@@ -424,11 +424,11 @@
             <p><strong>게임 소개</strong> — 6행 6열 방어 격자에 배치된 도형 외계인(△ · □ · ♥ · ♠)을 가로 또는 세로 한 줄로 이어, 보호막 숫자의 합을 목표 주파수(CANNON TARGET)와 똑같이 만들면 그 줄이 터지는 퍼즐 슈팅입니다. 위쪽 ‘ALIEN CIPHER DECODED’ 영역에는 도형마다의 보호막 숫자가 들어 있는 수식이 보이고, 목표 숫자는 매번 발사할 때마다 새로 정해집니다. 지구 체력(시간)이 60초에서 시작해 점수가 오를수록 줄어드는 속도가 빨라지고, 0이 되면 방어선이 돌파됩니다.</p>
             <p><strong>조작법</strong> — 도형이 있는 칸을 누른 채 드래그해 시작 칸에서 이어진 같은 가로줄이나 세로줄의 칸을 차례로 붙입니다. 경로의 숫자 합을 실시간으로 볼 수 있고, 합이 목표 숫자와 같아지면 손을 떼는 순간 양자 포가 발사됩니다. 경로는 되돌릴 수 있고 한 줄에 최대 6칸까지 이을 수 있습니다. 수식의 ? 칸에 도형의 보호막 숫자를 추측해 넣고 ‘해독’을 누르면 맞힐 때 보너스 200점과 5초를 받습니다.</p>
             <p><strong>고득점 공략</strong> — 처음에는 도형이 △·□ 두 종류뿐이므로, 먼저 수식과 몇 번의 발사로 두 도형의 값을 확정해 두면 목표 합을 만드는 조합이 빠르게 보입니다. 한 줄을 터뜨릴 때마다 점수는 ‘터진 칸 수 × 45 + 30’점이고 시간은 몇 초 회복되므로, 한 칸씩 지우기보다 긴 줄을 한 번에 만들어 칸 수를 늘리는 편이 유리합니다. 1섹터=500점마다 섹터가 올라가고 도형이 ♥, ♠로 늘면서 고를 수 있는 조합이 많아지는 대신 목표 합도 커집니다. 막히면 짧은 줄이라도 먼저 터뜨려 시간을 버세요.</p>
-            <p><strong>제작 노트</strong> — 도형별 값이 매 판 무작위로 정해지고 보호막 합이 너무 크지 않도록 제한해, 외우지 않고 계산해서 뚫는 퍼즐로 만들었습니다. 모바일 폰 화면에 맞춘 세로 레이아웃과 드래그 판정을 사용했으며, 상위 기록은 화면 아래 랭킹에 저장됩니다.</p>
+            <p><strong>제작 노트</strong> — 도형별 값이 매 판 무작위로 정해지고 보호막 합이 너무 크지 않도록 제한해, 외우지 않고 계산해서 뚫는 퍼즐로 만들었습니다. 모바일 폰 화면에 맞춘 세로 레이아웃과 드래그 판정을 사용했으며, 상위 기록은 지금 쓰는 브라우저에만 저장됩니다(외부 서버로 보내지 않습니다).</p>
             <p><strong>자주 묻는 질문</strong> — 도형 값은 판마다 달라서 지난 판의 숫자를 외워도 소용없습니다. 화면에 보이는 모든 수식을 각 도형의 값으로 정확히 맞혀야 ‘해독’이 성공하므로, 확실한 도형부터 하나씩 확정해 나가면 합리적으로 풀 수 있습니다. 시간이 15초 아래로 떨어지면 체력 바가 붉게 변하고, 한 줄을 터뜨릴 때마다 시간을 만회할 수 있으니 먼저 짧은 줄로 숨을 이으세요. 게임을 잠시 멈추고 싶으면 탭을 바꾸거나 다른 앱으로 가면 자동으로 일시정지됩니다.</p>
           </div>
           <button class="hit-start" type="submit" aria-label="START"></button>
-          <button id="start-lb" type="button" aria-label="랭킹"></button>
+          <button id="start-lb" type="button" aria-label="기기 기록"></button>
         </form>
       </div>
     </div>
@@ -446,7 +446,7 @@
         </div>
         <div id="level-badge" class="sector">SECTOR 1</div>
         <button type="button" class="icon-btn" id="sound-btn" aria-label="소리 끄기">🔊</button>
-        <button type="button" class="icon-btn" id="hud-lb" aria-label="랭킹">🏆</button>
+        <button type="button" class="icon-btn" id="hud-lb" aria-label="기기 기록">🏆</button>
       </header>
 
       <section class="eq-card glass relative shrink-0 rounded-2xl px-2 py-1.5" id="eq-card" aria-label="외계 암호">
@@ -488,7 +488,7 @@
           <p id="over-level" class="m-0 font-extrabold"></p>
           <p id="over-rank" class="m-0 font-extrabold"></p>
         </div>
-        <h3 id="lb-title" class="hud-k mb-1 mt-0">🏆 DEFENSE RANK · TOP 5</h3>
+        <h3 id="lb-title" class="hud-k mb-1 mt-0">🏆 DEFENSE RANK · 이 기기 TOP 5</h3>
         <div class="overflow-x-auto">
           <table>
             <thead>
@@ -515,17 +515,6 @@
         const COLS = 6;
         const ROWS = 6;
         const STORAGE_KEY = "math_puzzle_high_scores";
-        const BOARD_INDEX_KEY = "math_puzzle_board_index";
-        const SCORE_BOARDS = [
-          "https://crudcrud.com/api/0702d77b7991465ba2d2a58353d4e1cc/board/6ad42a8e28f90803e8ffbfa3",
-          "https://crudcrud.com/api/5c6cf8cf027b4088afc5fc9f6e72ad9d/board/6ad4573b28f90803e8ffbfc3",
-          "https://crudcrud.com/api/9d0e2a0bf2cc448b89c33b0c826b84ff/board/6ad4573c28f90803e8ffbfc4",
-          "https://crudcrud.com/api/f96d6cc847b14b57befc2da3e15430c4/board/6ad4573c28f90803e8ffbfc5",
-          "https://crudcrud.com/api/5e5593203e6c4d7ba1da9b9f26c887fd/board/6ad4573d28f90803e8ffbfc6",
-          "https://crudcrud.com/api/b2d0741228c44042b106f31906c9dfce/board/6ad4573d28f90803e8ffbfc7",
-          "https://crudcrud.com/api/d15829682fed470ba4385852dc0fad78/board/6ad4573e28f90803e8ffbfc8",
-          "https://crudcrud.com/api/28c0a18bdbfb425f9b8d8f7e92674359/board/6ad4573e28f90803e8ffbfc9",
-        ];
         const TIME_MAX = 60;
         const SHAPES = [
           { id: "tri", glyph: "△" },
@@ -1198,118 +1187,27 @@
               level: row.level,
               date: row.date,
             }))));
-          } catch (err) { /* the server list is the saved board */ }
-        }
-        function boardIndex() {
-          try {
-            const n = Number(localStorage.getItem(BOARD_INDEX_KEY));
-            if (Number.isInteger(n) && n >= 0 && n < SCORE_BOARDS.length) return n;
-          } catch (err) { /* start at the first board */ }
-          return 0;
-        }
-        function rememberBoard(index) {
-          try { localStorage.setItem(BOARD_INDEX_KEY, String(index)); } catch (err) { /* hint only */ }
-        }
-        function scoreRows(doc) {
-          if (Array.isArray(doc)) return doc;
-          if (doc && Array.isArray(doc.scores)) return doc.scores;
-          return [];
-        }
-        function plainScores(list) {
-          return list.slice(0, 5).map((row) => ({
-            name: row.name,
-            score: row.score,
-            level: row.level,
-            date: row.date,
-          }));
-        }
-        async function readBoard(index) {
-          const response = await fetch(SCORE_BOARDS[index], { cache: "no-store" });
-          if (!response.ok) {
-            const text = await response.text();
-            const err = new Error("scores");
-            if (response.status === 400 && /exceeded/i.test(text)) err.code = "exceeded";
-            throw err;
-          }
-          return normalizeScores(scoreRows(await response.json()));
-        }
-        async function writeBoard(index, list) {
-          const response = await fetch(SCORE_BOARDS[index], {
-            method: "PUT",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ scores: plainScores(list) }),
-          });
-          if (!response.ok) {
-            const text = await response.text();
-            const err = new Error("save");
-            if (response.status === 400 && /exceeded/i.test(text)) err.code = "exceeded";
-            throw err;
-          }
-        }
-        async function fetchScores() {
-          const start = boardIndex();
-          for (let step = 0; step < SCORE_BOARDS.length; step += 1) {
-            const index = (start + step) % SCORE_BOARDS.length;
-            try {
-              let list = await readBoard(index);
-              if (!list.length) {
-                const cached = readCache();
-                if (cached.length) {
-                  await writeBoard(index, cached);
-                  list = cached.slice(0, 5);
-                }
-              }
-              rememberBoard(index);
-              writeCache(list);
-              return list.slice(0, 5);
-            } catch (err) {
-              if (err && err.code === "exceeded") continue;
-              throw err;
-            }
-          }
-          throw new Error("scores");
+          } catch (err) { /* private mode: keep the record in memory only */ }
         }
         function keepsRank(list, entry) {
           if (!entry || entry.score <= 0) return false;
           const ranked = normalizeScores(list.concat(entry));
           return ranked.slice(0, 5).some((row) => row.name === entry.name && row.score === entry.score && row.level === entry.level && row.date === entry.date);
         }
-        async function commitScore(entry) {
+        function commitScore(entry) {
           if (!entry || entry.score <= 0) return false;
-          const start = boardIndex();
-          for (let step = 0; step < SCORE_BOARDS.length; step += 1) {
-            const index = (start + step) % SCORE_BOARDS.length;
-            try {
-              let current = await readBoard(index);
-              if (!current.length) {
-                const cached = readCache();
-                if (cached.length) current = cached;
-              }
-              if (!keepsRank(current, entry)) {
-                state.scores = current.slice(0, 5);
-                rememberBoard(index);
-                writeCache(state.scores);
-                return false;
-              }
-              const next = normalizeScores(current.concat(entry)).slice(0, 5);
-              await writeBoard(index, next);
-              rememberBoard(index);
-              state.scores = next;
-              writeCache(next);
-              return next.some((row) => row.name === entry.name && row.score === entry.score && row.level === entry.level && row.date === entry.date);
-            } catch (err) {
-              if (err && err.code === "exceeded") continue;
-              throw err;
-            }
+          const current = readCache();
+          if (!keepsRank(current, entry)) {
+            state.scores = current.slice(0, 5);
+            return false;
           }
-          throw new Error("save");
+          const next = normalizeScores(current.concat(entry)).slice(0, 5);
+          writeCache(next);
+          state.scores = next;
+          return next.some((row) => row.name === entry.name && row.score === entry.score && row.level === entry.level && row.date === entry.date);
         }
-        async function refreshScores() {
-          try {
-            state.scores = (await fetchScores()).slice(0, 5);
-          } catch (err) {
-            if (!state.scores.length) state.scores = readCache();
-          }
+        function refreshScores() {
+          state.scores = readCache();
           renderLeaderboard();
         }
         function renderLeaderboard() {
@@ -1335,7 +1233,7 @@
           }
           $("over-box").classList.toggle("hidden", !fromOver);
           $("retry-btn").classList.toggle("hidden", !fromOver);
-          $("lb-title").textContent = "🏆 DEFENSE RANK · TOP 5";
+          $("lb-title").textContent = "🏆 DEFENSE RANK · 이 기기 TOP 5";
           if (!state.scores.length) state.scores = readCache();
           renderLeaderboard();
           $("leaderboard").classList.remove("hidden");
@@ -1350,7 +1248,7 @@
             state.lastTs = 0;
           }
         }
-        async function gameOver() {
+        function gameOver() {
           if (state.over) return;
           state.over = true;
           state.running = false;
@@ -1359,14 +1257,11 @@
           cancelAnimationFrame(rafId);
           const entry = { name: state.name, score: state.score, level: level(), date: todayString() };
           state.latest = entry;
-          let made = false;
-          let failed = false;
-          try { made = await commitScore(entry); }
-          catch (err) { failed = true; }
+          const made = commitScore(entry);
           $("over-name").textContent = entry.name;
           $("over-score").textContent = String(entry.score);
           $("over-level").textContent = "SECTOR " + entry.level + " · 격추 " + state.clears;
-          $("over-rank").textContent = failed ? "순위 전송에 실패했습니다. 연결을 확인해 주세요." : made ? "방위 기록 TOP 5" : entry.score <= 0 ? "점수를 내면 기록됩니다." : "TOP 5 밖입니다. 다음 출격에서.";
+          $("over-rank").textContent = made ? "이 기기 기록 TOP 5" : entry.score <= 0 ? "점수를 내면 기록됩니다." : "이 기기 TOP 5 밖입니다. 다음 출격에서.";
           renderGrid();
           openLeaderboard(true);
           beep(392, 0.14, "triangle", 0.05);
