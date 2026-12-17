@@ -163,6 +163,10 @@ button {
 #preview-list { margin: 0; padding-left: 18px; font-weight: 800; }
 #preview-list li { margin: 4px 0; }
 .how p { margin: 4px 0; font-size: 13px; font-weight: 700; line-height: 1.45; color: #d9f6ff; }
+.guide-detail { margin-top: 4px; margin-bottom: 10px; }
+.guide-detail h2 { margin-top: 14px; color: #39fff0; }
+.guide-detail h2:first-child { margin-top: 0; }
+.guide-detail p { font-weight: 600; font-size: 13px; line-height: 1.65; color: #d9f6ff; word-break: keep-all; user-select: text; }
 
 #hud {
   position: absolute;

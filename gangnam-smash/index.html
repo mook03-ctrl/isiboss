@@ -12,6 +12,24 @@
     <meta property="og:description" content="강남역 사거리를 부수며 노는 3D 파괴 웹게임. 설치 없이 브라우저에서 바로." />
     <meta property="og:url" content="https://angrywork.com/gangnam-smash/" />
     <meta name="theme-color" content="#070b14">
+  <link rel="icon" href="../assets/boss-back.svg" type="image/svg+xml">
+  <script
+    async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7863183620197765"
+    crossorigin="anonymous"
+  ></script>
+  <style>
+    #guideOpen { min-height: 36px; padding: 0 10px; border: 0; border-radius: 14px; color: #fff; font: inherit; font-weight: 700; background: #3b3663; touch-action: manipulation; cursor: pointer; }
+    .game-guide { position: fixed; inset: 0; z-index: 40; overflow-y: auto; -webkit-overflow-scrolling: touch; background: rgba(4, 7, 14, 0.95); padding: 16px 14px 40px; touch-action: pan-y; user-select: text; -webkit-user-select: text; font-family: "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: #f4efe4; line-height: 1.72; }
+    .game-guide[hidden] { display: none; }
+    .game-guide__inner { max-width: 720px; margin: 0 auto; }
+    .game-guide__head { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 6px 0 10px; border-bottom: 1px solid #2a3448; }
+    .game-guide h2 { margin: 0; font-size: 20px; line-height: 1.35; }
+    .game-guide h3 { margin: 18px 0 4px; font-size: 16px; color: #ffb45a; }
+    .game-guide p, .game-guide li { font-size: 14px; margin: 0 0 8px; word-break: keep-all; }
+    .game-guide ul { margin: 0 0 8px; padding-left: 20px; }
+    #guideClose { flex: 0 0 auto; min-height: 38px; padding: 0 12px; border: 1px solid #ffb45a; border-radius: 12px; background: #121822; color: #ffb45a; font: inherit; font-weight: 700; cursor: pointer; }
+  </style>
   <script type="module" crossorigin src="./assets/index-NK0jkg0u.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-CdrIRIv8.css">
 </head>
@@ -32,6 +50,7 @@
         <div id="money">피해 0.00조</div>
         <button id="reset" type="button">도시 복구</button>
         <button id="names" type="button" class="on">건물명 ON</button>
+        <button id="guideOpen" type="button">📖 게임 안내</button>
       </div>
     </header>
     <button id="navMode" type="button">조준 모드</button>
@@ -52,5 +71,47 @@
       </div>
     </div>
   </div>
+
+  <section id="guidePanel" class="game-guide" hidden aria-labelledby="guideTitle">
+    <div class="game-guide__inner">
+      <header class="game-guide__head">
+        <h2 id="guideTitle">강남역 파괴 — 게임 소개·조작법·공략</h2>
+        <button id="guideClose" type="button">닫기 ✕</button>
+      </header>
+
+      <h3>게임 소개</h3>
+      <p>강남역 파괴(Gangnam Smash)는 강남역 사거리와 주변 오피스 빌딩을 3D로 부수며 파괴한 건물 수와 피해액을 쌓는 샌드박스 게임입니다. OpenStreetMap 지도 데이터를 바탕으로 실제 도로와 건물 이름을 세우고, 실시간 건물 데이터를 받지 못하면 대략적인 도시로 시작합니다. 화면 위쪽에 ‘파괴 0동’, ‘피해 0.00조’가 표시되고, 건물을 공격할 때마다 숫자가 올라갑니다. ‘도시 복구’ 버튼을 누르면 언제든 빈 도시로 되돌릴 수 있고, ‘건물명 ON/OFF’ 버튼으로 건물 이름표를 켜고 끌 수 있습니다.</p>
+
+      <h3>조작법</h3>
+      <ul>
+        <li><strong>PC</strong> — 마우스 우클릭으로 화면을 회전하고, 휠을 굴려 가까이·멀리 이동합니다. 왼쪽 클릭으로 지점을 조준해 공격합니다. 숫자 키 1~5로 무기를 바꿉니다.</li>
+        <li><strong>휴대폰</strong> — 두 손가락으로 지도를 이동하고, 길게 눌러 회전합니다. 화면 오른쪽 ‘조준 모드’ 버튼을 누르면 한 손가락 지도 이동과 한 손가락 조준·공격을 전환할 수 있습니다.</li>
+        <li><strong>1번 RPG 미사일</strong> — 누른 지점으로 로켓이 날아가 폭발합니다.</li>
+        <li><strong>2번 고출력 레이저</strong> — 누르고 드래그해 지점을 조준하면 하늘에서 굵은 빔이 내려와 건물을 가릅니다.</li>
+        <li><strong>3번 전술 핵폭탄</strong> — ‘전술핵 경보’가 울린 뒤 넓은 범위가 한 번에 날아갑니다.</li>
+        <li><strong>4번 원격 TNT</strong> — 건물을 누르면 최대 5개까지 폭탄이 부착되고, 화면 아래 ‘DETONATE’ 버튼으로 한꺼번에 기폭합니다.</li>
+        <li><strong>5번 고질라 조종</strong> — 지면을 누르면 고질라가 등장합니다. 조이스틱으로 이동하고 ‘발구르기’와 ‘원자 브레스’(누르고 있는 동안 발사)로 건물을 부수세요.</li>
+      </ul>
+
+      <h3>고득점 공략</h3>
+      <p>점수는 부순 건물의 규모가 클수록 크게 올라갑니다. 작고 낮은 건물보다 강남대로변의 크고 높은 오피스 빌딩을 노리고, 건물의 아랫부분을 먼저 무너뜨려 위층까지 연쇄적으로 무너지는 모습을 만들면 적은 발사로 ‘파괴 동 수’와 ‘피해액’을 동시에 늘릴 수 있습니다. TNT는 최대 5개까지 붙일 수 있으므로 기둥 주변에 여러 개를 붙였다가 한 번에 터뜨리는 것이 효율적이고, 전술 핵폭탄은 건물이 밀집한 교차로 중심에 떨어뜨려야 합니다. 고질라는 이동이 느린 대신 원자 브레스를 누르고 있으면 앞쪽 건물을 길게 잘라 내므로, 지상에서 조준하기 어려운 높은 건물을 정리할 때 쓰세요.</p>
+
+      <h3>제작 노트</h3>
+      <p>Three.js와 WebAssembly 물리 엔진으로 만들었고, 건물마다 층을 잘라 받은 충격이 위층으로 전달되도록 구현했습니다. 실제 도로·건물 배치는 OpenStreetMap 데이터를 사용하며, 화면 위 OpenStreetMap 링크로 출처를 밝힙니다. 지도 데이터를 불러오지 못해도 대략적인 도시로 게임을 바로 시작할 수 있도록 했습니다.</p>
+    </div>
+  </section>
+
+  <script>
+    (function () {
+      var open = document.getElementById('guideOpen');
+      var panel = document.getElementById('guidePanel');
+      var close = document.getElementById('guideClose');
+      function setOpen(on) { panel.hidden = !on; if (on) panel.scrollTop = 0; }
+      open.addEventListener('click', function (e) { e.stopPropagation(); setOpen(true); });
+      close.addEventListener('click', function () { setOpen(false); });
+      panel.addEventListener('click', function (e) { e.stopPropagation(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+    })();
+  </script>
 </body>
 </html>

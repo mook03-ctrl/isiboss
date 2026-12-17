@@ -7,13 +7,19 @@
   <title>Quiz Dash | angrywork</title>
   <meta name="description" content="퀴즈를 풀며 달리는 네온 러닝 게임 Quiz Dash. 수학, 영어, 상식 관문을 통과하세요.">
   <link rel="canonical" href="https://angrywork.com/quiz-dash/">
+  <link rel="icon" href="../assets/boss-back.svg" type="image/svg+xml">
+  <script
+    async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7863183620197765"
+    crossorigin="anonymous"
+  ></script>
   <meta property="og:title" content="Quiz Dash | angrywork">
   <meta property="og:url" content="https://angrywork.com/quiz-dash/">
   <meta property="og:image" content="https://angrywork.com/quiz-dash/start-screen.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@500;700;900&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
   <div id="stage">
@@ -45,6 +51,20 @@
           <p>관문에서 위 길은 A, 아래 길은 B입니다.</p>
           <p>정답은 초록 불꽃과 2배 점수. 오답은 붉은 가속, 살아남으면 생존 점수.</p>
           <p>한 챕터에 수학, 영어, 상식이 함께 나옵니다.</p>
+        </section>
+        <section class="glass how guide-detail" aria-label="게임 소개와 공략">
+          <h2>게임 소개</h2>
+          <p>Quiz Dash는 네온 빛으로 빛나는 길 위를 자동으로 달리며, 다가오는 관문에서 위(위쪽 길은 A, 아래쪽 길은 B) 길을 골라 정답을 고르는 러닝 퀴즈 게임입니다. 한 챕터에 다섯 개의 관문이 있고, 그 안에 수학·영어·상식 문제가 섞여 나옵니다. 관문 다섯 개를 모두 통과하면 다음 챕터로 넘어가고, 챕터가 올라갈수록 계산은 커지고 단어와 상식은 어려워집니다.</p>
+          <h2>조작법</h2>
+          <p>캐릭터는 저절로 달리므로 이동 버튼은 없습니다. 화면 아무 곳이나 터치(또는 클릭)하면 캐릭터가 떠오르고, 손을 떼면 천천히 내려옵니다. 관문이 다가오면 문제 카드의 A·B 보기를 읽고, 위쪽 길로 가면 A, 아래쪽 길로 가면 B로 응답합니다. 이름을 입력하고 START를 누르면 바로 달리기 시작하며, BEST 최고 점수와 TOP 10 랭킹을 볼 수 있습니다.</p>
+          <h2>고득점 공략</h2>
+          <p>정답을 맞히면 콤보가 하나 쌓이고 콤보 수에 비례한 보너스 점수가 들어가며, 달리기 속도가 빨라져 같은 시간에 더 많은 생존 점수를 얻습니다. 오답을 고르면 콤보가 초기화되고 붉은 가속 구간이 이어지지만, 살아남기만 하면 위로 점수가 들어가므로 길을 완전히 놓치지 않는 것이 중요합니다. 영어 단어와 기초 상식을 평소에 조금씩 외워 두면 정답률이 올라가고, 수학은 곱셈·나눗셈 문제가 많으니 시간이 날 때 암산을 연습해 두세요. 점프 높이로 위·아래 길을 고르므로 관문이 보이면 미리 한 번씩 점프해 감각을 익히는 것이 좋습니다.</p>
+          <h2>제작 노트</h2>
+          <p>Phaser 3 엔진으로 만들었고, 챕터를 세 단계 티어로 나눠 수학 자릿수, 영어 단어, 상식 문제의 난이도를 조절합니다. 모바일 가로 화면을 기준으로 문제 카드와 관문 글자를 크게 배치했으며, 소리 버튼으로 효과음을 끄고 켤 수 있습니다.</p>
+          <h2>자주 묻는 질문</h2>
+          <p><strong>Q. 한 챕터는 얼마나 걸리나요?</strong> 관문 다섯 개를 통과하면 다음 챕터로 넘어가며, 문제를 빨리 읽을수록 같은 시간에 더 멀리 달립니다. 챕터가 올라갈수록 수학 문제는 커지고 영어·상식도 어려워집니다.</p>
+          <p><strong>Q. 이름은 꼭 적어야 하나요?</strong> 이름을 비워 두면 기본값 Player로 플레이하게 되며, 랭킹에는 입력한 이름과 점수·챕터·콤보 수가 표시됩니다. 다른 사람의 개인정보를 쓰지 말고 별명을 권합니다.</p>
+          <p><strong>Q. 소리가 안 날 때는?</strong> 브라우저 정책상 첫 터치 이후에 소리가 켜집니다. 우측 상단 🔊 버튼으로 끄고 켤 수 있고, 화면을 가로로 돌리면 글자가 더 크게 보입니다.</p>
         </section>
         <p id="boot-error" class="hidden">게임을 불러오지 못했습니다. 새로고침해 주세요.</p>
       </section>

@@ -19,7 +19,6 @@
   const YELL_TEXT = "Sibal";
   const BOSS_PAIN = "으악~~";
   const BOSS_SCREAM = "으악~~~!!!!";
-  const COMING_SOON = "고마워 준비중이야...";
   const REVEAL_MS = 380;
   const heroineScene = document.getElementById("heroine-scene");
   const hairPullFx = document.getElementById("hair-pull-fx");
@@ -255,17 +254,6 @@
     }, durationMs);
   }
 
-  function showComingSoon(durationMs, position) {
-    const el = document.createElement("div");
-    el.className =
-      position === "bottom" ? "fx-coming-soon fx-coming-soon--bottom" : "fx-coming-soon";
-    el.textContent = COMING_SOON;
-    fxLayer.appendChild(el);
-    window.setTimeout(() => {
-      if (el.parentNode === fxLayer) el.remove();
-    }, durationMs);
-  }
-
   function showHeroineScene() {
     if (heroineScene) {
       heroineScene.hidden = false;
@@ -409,20 +397,9 @@
     });
   }
 
-  function watchAdSpecial() {
-    if (busy) return;
-    setBusy(true);
-    clearFx();
-    clearTimers();
-    resetScene();
-    showComingSoon(1100);
-    scheduleReset(1200);
-  }
-
-  function watchAdRealQuit() {
+  function hairPull() {
     runAction(() => {
       window.setTimeout(() => {
-        showComingSoon(2000, "bottom");
         showHeroineScene();
         boss.classList.add("is-hair-pulled", "is-panicked", "is-thrown-hit");
         showBossScream();
@@ -466,11 +443,8 @@
       case "flip":
         flipDesk();
         break;
-      case "ad-special":
-        watchAdSpecial();
-        break;
-      case "ad-real":
-        watchAdRealQuit();
+      case "hairpull":
+        hairPull();
         break;
       default:
         break;

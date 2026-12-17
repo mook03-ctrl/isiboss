@@ -54,12 +54,14 @@ body {
   gap: 0.45rem;
 }
 
-/* 데스크톱: 뷰포트 고정 (페이지 스크롤 없음) */
+/* 데스크톱: 첫 화면은 게임 뷰포트 고정, 아래 안내 섹션은 스크롤 */
 @media (hover: hover) and (pointer: fine) and (min-width: 769px) {
   html,
   body {
-    height: 100%;
-    overflow: hidden;
+    height: auto;
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
   }
 
   .app {
@@ -3859,8 +3861,15 @@ body.is-stock-page .app {
 
 .control-pad__extra {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.4rem;
+}
+
+.control-pad__extra .sketch-btn {
+  font-size: clamp(0.8rem, 2.5vw, 1.08rem);
+  padding: 0.5rem 0.2rem;
+  line-height: 1.15;
+  word-break: keep-all;
 }
 
 .control-pad__promo {
@@ -3951,6 +3960,78 @@ body.is-stock-page .app {
 .sketch-btn:focus-visible {
   outline: 3px dashed var(--ink);
   outline-offset: 2px;
+}
+
+/* ========== 홈 하단 안내 섹션 ========== */
+.site-guide {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 1.2rem 1.1rem 3rem;
+  font-family: "Jua", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  font-weight: 400;
+  font-size: clamp(0.92rem, 2.4vw, 1.02rem);
+  line-height: 1.8;
+  color: var(--ink);
+  word-break: keep-all;
+}
+
+.site-guide__kicker {
+  display: inline-block;
+  margin: 0 0 0.5rem;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.82em;
+  letter-spacing: 0.04em;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: #fffbe0;
+  transform: rotate(-0.6deg);
+}
+
+.site-guide h2 {
+  margin: 0 0 0.8rem;
+  font-size: clamp(1.35rem, 3.6vw, 1.75rem);
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.site-guide h3 {
+  margin: 1.8rem 0 0.5rem;
+  padding-bottom: 0.25rem;
+  font-size: clamp(1.05rem, 2.8vw, 1.2rem);
+  font-weight: 400;
+  border-bottom: 2px dashed rgba(20, 20, 20, 0.35);
+}
+
+.site-guide p {
+  margin: 0 0 0.8rem;
+}
+
+.site-guide ul,
+.site-guide ol {
+  margin: 0 0 0.9rem;
+  padding-left: 1.35rem;
+}
+
+.site-guide li {
+  margin-bottom: 0.45rem;
+}
+
+.site-guide a {
+  color: #1d4ed8;
+  text-underline-offset: 2px;
+}
+
+.site-guide__note {
+  padding: 0.7rem 0.85rem;
+  font-size: 0.94em;
+  background: rgba(255, 214, 120, 0.22);
+  border: 2px solid rgba(20, 20, 20, 0.45);
+  border-radius: 14px;
+}
+
+.site-guide__links {
+  margin-top: 1.4rem;
+  text-align: center;
 }
 
 .app-footer {
