@@ -126,6 +126,48 @@ button:focus-visible {
   justify-content: flex-start;
   padding-top: calc(28px + var(--sat));
   gap: 6px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  pointer-events: auto;
+  touch-action: pan-y;
+}
+
+.title-guide {
+  flex: 0 0 auto;
+  width: 100%;
+  max-width: 440px;
+  margin: 12px 0 24px;
+  padding: 12px 14px 14px;
+  text-align: left;
+  color: #161616;
+  background: rgba(255, 248, 234, 0.96);
+  border: 4px solid #161616;
+  border-radius: 18px;
+  box-shadow: 0 4px 0 #161616;
+  font-size: 14px;
+  line-height: 1.68;
+  word-break: keep-all;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.title-guide h2 {
+  margin: 14px 0 4px;
+  font-size: 18px;
+  line-height: 1.3;
+  color: #b8430b;
+}
+
+.title-guide h2:first-child {
+  margin-top: 0;
+}
+
+.title-guide p {
+  margin: 0 0 6px;
+}
+
+.title-guide strong {
+  color: #161616;
 }
 
 .logo-wrap { text-align: center; line-height: 0.88; }

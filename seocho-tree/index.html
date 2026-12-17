@@ -7,6 +7,12 @@
   <title>The Seed of Seocho — angrywork.com</title>
   <meta name="description" content="길에서 주운 빛나는 씨앗이 아파트만큼 자라 나무 괴물이 된 이야기. Jaden(나무 칼)과 Hyo(햄스터) 중 하나를 골라 건물을 오르며 괴물과 싸우고 랭킹 TOP 5에 도전하는 액션 웹게임입니다." />
   <link rel="canonical" href="https://angrywork.com/seocho-tree/">
+  <link rel="icon" href="../assets/boss-back.svg" type="image/svg+xml">
+  <script
+    async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7863183620197765"
+    crossorigin="anonymous"
+  ></script>
   <meta property="og:title" content="The Seed of Seocho">
   <meta property="og:url" content="https://angrywork.com/seocho-tree/">
   <meta property="og:image" content="https://angrywork.com/seocho-tree/plant.jpg">
@@ -64,6 +70,14 @@
       width:min(920px, 96vw); background:rgba(255,250,242,.96); border:4px solid #24170f; border-radius:20px; padding:14px;
     }
     .select-card { display:grid; grid-template-columns:1.05fr .95fr; gap:12px; align-items:center; }
+    .guide-card { max-height:88dvh; overflow-y:auto; -webkit-overflow-scrolling:touch; touch-action:pan-y; line-height:1.7; }
+    .guide-card h1 { margin:0 0 8px; font-size:clamp(22px, 5vw, 30px); }
+    .guide-card h2 { margin:16px 0 4px; font-size:clamp(17px, 3.6vw, 20px); color:#7a3a0e; }
+    .guide-card p { margin:0 0 8px; font-size:clamp(14px, 3vw, 16px); word-break:keep-all; }
+    .guide-card ul { margin:0 0 8px; padding-left:20px; }
+    .guide-card li { margin-bottom:4px; font-size:clamp(14px, 3vw, 16px); }
+    .guide-card .row { margin-top:12px; }
+    .caption .row { margin-top:8px; }
     .select-card img { width:100%; max-height:70dvh; object-fit:cover; border-radius:14px; border:3px solid #24170f; }
     #play { position:fixed; inset:0; width:100%; height:100%; background:#14110e; overflow:hidden; }
     #play.on { display:block; }
@@ -154,7 +168,10 @@
     <div class="caption">
       <p class="sub" id="slideText"></p>
       <div class="dots" id="dots"></div>
-      <button class="primary" id="startBtn" type="button">시작하기</button>
+      <div class="row">
+        <button class="primary" id="startBtn" type="button">시작하기</button>
+        <button class="ghost" id="guideBtn" type="button">게임 안내</button>
+      </div>
     </div>
   </section>
 
@@ -184,6 +201,28 @@
           <button class="ghost" id="selectBack" type="button">뒤로</button>
           <button class="primary" id="selectGo" type="button">아파트로</button>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel-screen" id="guideScreen">
+    <div class="name-card guide-card">
+      <h1>게임 안내 — The Seed of Seocho</h1>
+      <h2>게임 소개</h2>
+      <p>길에서 주운 빛나는 씨앗이 아파트만큼 자란 나무 괴물이 되어 동네를 습격한다는 이야기의 2D 액션 게임입니다. 타이틀 화면의 그림을 넘겨 보면 ‘씨앗을 심다 → 나무가 자라다 → 나무 괴물이 되다’ 세 장면으로 이야기를 먼저 볼 수 있습니다. 지상에서 시작해 흙과 돌을 파고 내려가며 두더지 굴, 개미굴, 지네굴, 거미굴, 고구마와 뿌리 굴의 다섯 층을 지나고, 마지막에는 지하 깊은 곳의 씨앗을 다섯 번 칠해 부수면 결말을 맞습니다.</p>
+      <h2>조작법</h2>
+      <ul>
+        <li><strong>이동·점프</strong> — 스마트폰은 화면 왼쪽 방향 버튼, PC는 ← →(또는 A·D), ↑·W·스페이스로 점프합니다.</li>
+        <li><strong>공격(A) · 필살(B)</strong> — 스마트폰은 오른쪽 A·B 버튼, PC는 J 공격, K 필살입니다. Jaden은 나무 칼로 근접 공격하고(필살: 전방으로 크게 베는 엄마 등짝 스매싱), Hyo는 햄스터를 던지고(필살: 커진 햄스터 머리박치기) 원거리에서 싸웁니다.</li>
+        <li><strong>파기</strong> — 위로 길게 누르거나 PC에서 S를 누르면 발밑을, 공격하면 바라보는 앞쪽을 파서 흙·돌 블록을 부술 수 있습니다.</li>
+        <li><strong>퀴즈 선택</strong> — 초록 퀴즈 블록을 부수면 문제가 나오고, A·B 버튼(PC는 A·B 또는 1·2 키)으로 답을 고릅니다.</li>
+      </ul>
+      <h2>고득점 공략</h2>
+      <p>점수는 <strong>처치 수×100 + 캔 지형×10 + 퀴즈 정답×500 + 남은 체력×50</strong>으로 계산됩니다. 가장 큰 점수원은 초록 퀴즈 블록이므로, 보이면 우선적으로 파고 들어가 문제를 맞히세요. 정답을 맞히면 체력과 최대 체력이 50 오르고 공격력이 30 오르며 10초 동안 각성 상태가 되어 공격력이 두 배가 됩니다. 파란 블록은 체력을 30 회복시키고, 수상한 주황 블록(C)은 괴물이 나오거나 10초 무적이 됩니다. 빨간 보스는 공격력 200 이상이어야 피해가 들어가고 최종 씨앗은 250 이상이 필요하니, 아래층으로 내려가기 전에 괴물을 꾸준히 잡고 퀴즈를 챙겨야 합니다. 모든 괴물을 쓰러뜨려야 길과 씨앗이 열리고, 그 뒤에 씨앗을 공격할 수 있습니다.</p>
+      <h2>제작 노트</h2>
+      <p>캔버스 2D 타일맵으로 지하 다섯 층을 절차적으로 만들고, 층마다 등장하는 괴물의 종류와 체력·패턴을 나눴습니다. 모바일에서는 가로 화면과 전체 화면을 자동으로 요청하고, 상위 5개 기록은 이용자 브라우저에만 저장됩니다. 영어 단어와 곱셈·나눗셈 문제가 함께 나오도록 퀴즈 은행을 직접 구성했습니다.</p>
+      <div class="row">
+        <button class="primary" id="guideClose" type="button">닫기</button>
       </div>
     </div>
   </section>
@@ -1952,6 +1991,8 @@ function pick(who){
 document.getElementById('prevSlide').onclick = ()=>{ slide = (slide+SLIDES.length-1)%SLIDES.length; renderSlide(); };
 document.getElementById('nextSlide').onclick = ()=>{ slide = (slide+1)%SLIDES.length; renderSlide(); };
 document.getElementById('startBtn').onclick = ()=>{ state.mode='name'; show('nameScreen'); document.getElementById('nameInput').focus(); };
+document.getElementById('guideBtn').onclick = ()=>{ show('guideScreen'); };
+document.getElementById('guideClose').onclick = ()=>{ show('title'); renderSlide(); };
 document.getElementById('nameBack').onclick = ()=>{ state.mode='title'; show('title'); };
 document.getElementById('nameNext').onclick = ()=>{
   const n = document.getElementById('nameInput').value.trim();

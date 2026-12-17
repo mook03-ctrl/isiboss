@@ -19,9 +19,9 @@ npx --yes serve .
 
 ## 조작
 
-- 던지기: 수첩, 물컵, 모니터, 휴대폰, 의자
-- 소리지르기 / 책상 뒤집기
-- 광고 보상 버튼 (준비중 연출 포함)
+- 던지기: 수첩, 물컵, 모니터, 휴대폰, 의자, 키보드, 마우스
+- 소리지르기 / 책상 엎기 / 머리 쥐어뜯기
+- 게임 목록(/games/): The Stickman Fight, Shape-math(COSMIC CIPHER), Quiz Dash, The Seed of Seocho, Gangnam Smash
 
 ---
 
