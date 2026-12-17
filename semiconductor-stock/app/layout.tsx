@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
 import "./globals.css";
 
 export const viewport: Viewport = {
@@ -56,14 +55,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ko">
-      <body>
-        <Script
-          id="adsense-loader"
+      <head>
+        <script
           async
-          strategy="beforeInteractive"
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7863183620197765"
           crossOrigin="anonymous"
-        />
+        ></script>
+      </head>
+      <body>
         <div className="min-h-screen">
           <header className="border-b-2 border-ink/15 bg-white/60 backdrop-blur-sm">
             <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4 sm:px-6">
