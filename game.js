@@ -16,7 +16,7 @@
   const myMonitor = document.getElementById("my-monitor");
   const monitorStatus = document.querySelector(".my-monitor-status");
 
-  const YELL_TEXT = "Sibal";
+  const YELL_TEXT = "Siba";
   const BOSS_PAIN = "으악~~";
   const BOSS_SCREAM = "으악~~~!!!!";
   const REVEAL_MS = 380;
