@@ -96,7 +96,7 @@ export default function HomePage() {
             채권·금·달러·암호화폐·섹터 ETF 등 여러 자산의 달러 거래대금(Dollar Volume)을
             모두 더한 뒤, 각 자산이 차지하는 비중을 100%로 정규화해 보여 주는 글로벌 자본 흐름
             참고 대시보드입니다. 데이터는 Yahoo Finance(yahoo-finance2/yahoo-chart)와
-            CoinGecko에서 받아 빌드할 때 정적 JSON으로 셈아 두며, 별도 API 키는 필요 없습니다.
+            CoinGecko에서 받아 빌드할 때 정적 JSON으로 정리해 두며, 별도 API 키는 필요 없습니다.
             화면은 1분마다 자동으로 다시 읽고, 상단의 ‘새로고침’ 버튼으로 즉시 갱신할 수 있습니다.
           </p>
         </div>
