@@ -496,12 +496,12 @@ window.SEOUL_PLACES = [
 
 /* 큰 자본 레이어 — 확인된 기업 본사·사옥 소재 */
 window.SEOUL_CAPITAL = [
-  { name: "삼성 서초사옥(삼성타운)", lat: 37.496609, lng: 127.026902, note: "서초동 1320-10. 2008년 11월 삼성전자·삼성물산·삼성생명 입주. 삼성은 1997년부터 계열사 이름으로 나누어 부지를 매입했다.", url: "https://www.hani.co.kr/arti/specialsection/newpickup_section/317729.html" },
+  { name: "삼성 서초사옥(삼성타운)", lat: 37.496609, lng: 127.026902, note: "서초동 1320-10. 2008년 11월 삼성전자·삼성물산·삼성생명 입주. 삼성은 1997년부터 계열사 이름으로 나누어 부지를 매입했다.", url: "https://www.etnews.com/200811140178" },
   { name: "LG트윈타워 (LG그룹 본사)", lat: 37.527983, lng: 126.929114, note: "여의도동 20. 1978년 부지 매입, 1987년 럭키금성트윈타워로 준공(34층 쌍둥이 빌딩). 1995년 LG트윈타워로 개명.", url: "https://ko.wikipedia.org/wiki/LG트윈타워" },
   { name: "63빌딩 (한화생명 본사)", lat: 37.519789, lng: 126.940308, note: "1985년 완공 당시 대한생명 사옥. 지금은 한화생명 본사.", url: "https://ko.wikipedia.org/wiki/63빌딩" },
   { name: "롯데월드타워 (롯데물산)", lat: 37.512464, lng: 127.102543, note: "1987년 롯데가 부지를 매입, 2010년 착공해 2016년 12월 완공·2017년 4월 개장. 123층 555m.", url: "https://ko.wikipedia.org/wiki/롯데월드타워" },
   { name: "아모레퍼시픽 본사", lat: 37.528692, lng: 126.968757, note: "용산구 한강대로 100. 1956년 같은 자리에 460평을 사 2017년 신본사 완공까지 부지를 4,400평으로 키웠다.", url: "https://www.apgroup.com/int/ko/news/2017-11-13.html" },
-  { name: "교보생명빌딩", lat: 37.570800, lng: 126.977900, note: "광화문. 교보생명 본사와 교보문고 본점.", url: "https://ko.wikipedia.org/wiki/%EA%B5%90%EB%B3%B4%EB%B3%B8%EA%B4%80" },
+  { name: "교보생명빌딩", lat: 37.570800, lng: 126.977900, note: "광화문. 교보생명 본사와 교보문고 본점.", url: "https://ko.wikipedia.org/wiki/%EA%B5%90%EB%B3%B4%EC%83%9D%EB%AA%85" },
   { name: "SK서린빌딩 (SK그룹 본사)", lat: 37.569760, lng: 126.980272, note: "종로 26. SK그룹 본사.", url: "https://ko.wikipedia.org/wiki/SK%EC%84%9C%EB%A6%B0%EB%B9%8C%EB%94%A9" },
   { name: "포스코센터 (포스코 본사)", lat: 37.505852, lng: 127.056107, note: "테헤란로 440, 역삼동. 포스코 본사.", url: "https://ko.wikipedia.org/wiki/%ED%8F%AC%EC%8A%A4%EC%BD%94%EC%84%BC%ED%84%B0" },
   { name: "YG엔터테인먼트 사옥", lat: 37.548992, lng: 126.907834, note: "합정동. 엔터테인먼트 기업 사옥이 홍대·합정 상권에 들어선 사례.", url: "https://ko.wikipedia.org/wiki/YG%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8" }
