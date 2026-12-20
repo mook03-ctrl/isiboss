@@ -214,7 +214,8 @@ window.SEOUL_PLACES = [
       { label: "위키백과·테헤란로", url: "https://ko.wikipedia.org/wiki/테헤란로" },
       { label: "위키백과·영동지구", url: "https://ko.wikipedia.org/wiki/영동지구" },
       { label: "강남의 공동묘지 이야기", url: "https://brunch.co.kr/@dhkang/159" },
-      { label: "한겨레·삼성 서초동 시대", url: "https://www.hani.co.kr/arti/specialsection/newspickup_section/317729.html" },
+      { label: "전자신문·삼성 서초동 시대", url: "https://www.etnews.com/200811140178" },
+      { label: "중앙일보·서초동 삼성타운", url: "https://www.joongang.co.kr/article/2449672" },
       { label: "서울시 상권분석서비스", url: "https://data.seoul.go.kr/dataList/OA-15572/S/1/datasetView.do" }
     ]
   },
