@@ -1,7 +1,7 @@
 {
   "source": "yahoo-chart+yahoo-finance2+coingecko",
-  "fetchedAt": "2026-12-20T01:50:57.884Z",
-  "totalDollarVolume": 39859205483.66,
+  "fetchedAt": "2026-12-20T07:57:09.583Z",
+  "totalDollarVolume": 37117156755.66,
   "assets": [
     {
       "id": "CRYPTO",
@@ -9,13 +9,13 @@
       "name": "Bitcoin + Ethereum",
       "nameKo": "암호화폐 (BTC+ETH)",
       "category": "risk-crypto",
-      "price": 46892,
-      "volume": 24092983646,
-      "dollarVolume": 24092983646,
-      "change24h": -0.016378920432999825,
-      "marketCap": 1134946842169,
-      "weight": 60.445217995819675,
-      "flowEstimate": -3946170.6213140003
+      "price": 46535,
+      "volume": 21350934918,
+      "dollarVolume": 21350934918,
+      "change24h": -1.4671385424427286,
+      "marketCap": 1126226491065,
+      "weight": 57.523088469712036,
+      "flowEstimate": -313247795.35384077
     },
     {
       "id": "SMH",
@@ -29,7 +29,7 @@
       "change24h": 0.498,
       "marketCap": null,
       "highlight": true,
-      "weight": 11.71105513107527,
+      "weight": 12.576215251962115,
       "flowEstimate": 23246308.97442
     },
     {
@@ -44,7 +44,7 @@
       "change24h": -1.533,
       "marketCap": null,
       "highlight": false,
-      "weight": 8.033683775540142,
+      "weight": 8.62717622763953,
       "flowEstimate": -49089151.49292
     },
     {
@@ -59,7 +59,7 @@
       "change24h": 1.217,
       "marketCap": null,
       "highlight": false,
-      "weight": 6.927504335559208,
+      "weight": 7.439277222059679,
       "flowEstimate": 33604390.447960004
     },
     {
@@ -74,7 +74,7 @@
       "change24h": 0.135,
       "marketCap": null,
       "highlight": false,
-      "weight": 6.495954168131722,
+      "weight": 6.97584606774916,
       "flowEstimate": 3495468.222
     },
     {
@@ -89,7 +89,7 @@
       "change24h": 0.1067,
       "marketCap": null,
       "highlight": false,
-      "weight": 6.3292492797785425,
+      "weight": 6.796825771454866,
       "flowEstimate": 2691815.303892
     },
     {
@@ -104,7 +104,7 @@
       "change24h": 0.323,
       "marketCap": null,
       "highlight": false,
-      "weight": 0.05731330999401128,
+      "weight": 0.06154735975706549,
       "flowEstimate": 73788.15490000001
     },
     {
@@ -119,7 +119,7 @@
       "change24h": 5.2078,
       "marketCap": null,
       "highlight": false,
-      "weight": 0.00002200410142042462,
+      "weight": 0.00002362966554183211,
       "flowEstimate": 456.75843148
     }
   ],
@@ -127,10 +127,10 @@
     "kind": "NEUTRAL",
     "label": "NEUTRAL / CONSOLIDATION",
     "summary": "위험 자산과 반도체 간 자금 흐름이 균형을 이루는 구간입니다. 추세 확인 후 분할 대응하세요.",
-    "smhWeight": 11.71105513107527,
+    "smhWeight": 12.576215251962115,
     "smhWeightDeltaProxy": -0.41141666666666665,
     "netFlowEstimate": 23246308.97442,
-    "relativeVolumeRatio": 0.7920794618681064,
-    "riskVolumeChangeAvg": 1.2274035132611667
+    "relativeVolumeRatio": 0.8733509166141656,
+    "riskVolumeChangeAvg": 0.9856102429262119
   }
 }
