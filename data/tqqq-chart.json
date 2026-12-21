@@ -1,5 +1,5 @@
 {
-  "savedAt": 1797865002416,
+  "savedAt": 1797892329397,
   "source": "yahoo",
   "closes": [
     42.529998779296875,
@@ -501,7 +501,7 @@
     45.45000076293945,
     51.5099983215332,
     53.880001068115234,
-    53.245
+    54.19
   ],
   "highs": [
     42.619998931884766,
@@ -1508,8 +1508,8 @@
     1797863400
   ],
   "meta": {
-    "regularMarketPrice": 53.245,
-    "regularMarketTime": 1797865001,
+    "regularMarketPrice": 54.19,
+    "regularMarketTime": 1797886801,
     "regularMarketDayHigh": 55.06
   }
 }
