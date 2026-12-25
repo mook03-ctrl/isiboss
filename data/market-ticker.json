@@ -1,5 +1,5 @@
 {
-  "savedAt": 1798220379568,
+  "savedAt": 1798238760771,
   "source": "pykrx+yahoo",
   "quotes": {
     "^KS11": {
@@ -28,8 +28,8 @@
     },
     "KRW=X": {
       "symbol": "KRW=X",
-      "regularMarketPrice": 1342.14,
-      "regularMarketChangePercent": 0.6872,
+      "regularMarketPrice": 1332.78,
+      "regularMarketChangePercent": -0.015,
       "source": "yahoo"
     }
   }
