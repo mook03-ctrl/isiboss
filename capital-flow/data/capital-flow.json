@@ -1,7 +1,7 @@
 {
   "source": "yahoo-chart+yahoo-finance2+coingecko",
-  "fetchedAt": "2026-12-24T22:47:14.196Z",
-  "totalDollarVolume": 52797883695.225,
+  "fetchedAt": "2026-12-25T03:01:27.955Z",
+  "totalDollarVolume": 54291501907,
   "assets": [
     {
       "id": "CRYPTO",
@@ -9,13 +9,13 @@
       "name": "Bitcoin + Ethereum",
       "nameKo": "암호화폐 (BTC+ETH)",
       "category": "risk-crypto",
-      "price": 48940,
-      "volume": 47277792401,
-      "dollarVolume": 47277792401,
-      "change24h": 3.6462888438243666,
-      "marketCap": 1175056011386,
-      "weight": 89.54486258182308,
-      "flowEstimate": 1723884869.924107
+      "price": 49348,
+      "volume": 48771434837,
+      "dollarVolume": 48771434837,
+      "change24h": 4.054181998557209,
+      "marketCap": 1184285886729,
+      "weight": 89.83253939178965,
+      "flowEstimate": 1977282731.5997133
     },
     {
       "id": "SMH",
@@ -24,13 +24,13 @@
       "nameKo": "반도체 (SMH)",
       "category": "risk-equity",
       "price": 448.65,
-      "volume": 4497731,
-      "dollarVolume": 2017907013.1499999,
+      "volume": 4497700,
+      "dollarVolume": 2017893105,
       "change24h": -0.671,
       "marketCap": null,
       "highlight": true,
-      "weight": 3.821946774985032,
-      "flowEstimate": -13540156.0582365
+      "weight": 3.716775248650518,
+      "flowEstimate": -13540062.734550001
     },
     {
       "id": "TLT",
@@ -39,13 +39,13 @@
       "nameKo": "미 국채 (TLT)",
       "category": "safe",
       "price": 79.67,
-      "volume": 15262663,
-      "dollarVolume": 1215976361.21,
+      "volume": 15262700,
+      "dollarVolume": 1215979309,
       "change24h": -0.275,
       "marketCap": null,
       "highlight": false,
-      "weight": 2.30307784347798,
-      "flowEstimate": -3343934.9933275003
+      "weight": 2.239723098990598,
+      "flowEstimate": -3343943.0997500005
     },
     {
       "id": "GLD",
@@ -54,13 +54,13 @@
       "nameKo": "금 (GLD)",
       "category": "safe",
       "price": 332.44,
-      "volume": 2932909,
-      "dollarVolume": 975016267.96,
+      "volume": 2932900,
+      "dollarVolume": 975013276,
       "change24h": 0.341,
       "marketCap": null,
       "highlight": false,
-      "weight": 1.8466957380115216,
-      "flowEstimate": 3324805.4737436003
+      "weight": 1.7958856206818035,
+      "flowEstimate": 3324795.2711600005
     },
     {
       "id": "XLF",
@@ -69,13 +69,13 @@
       "nameKo": "금융 (XLF)",
       "category": "risk-equity",
       "price": 56.1,
-      "volume": 12018740,
-      "dollarVolume": 674251314,
+      "volume": 12018700,
+      "dollarVolume": 674249070,
       "change24h": 1.045,
       "marketCap": null,
       "highlight": false,
-      "weight": 1.2770423108094742,
-      "flowEstimate": 7045926.231299999
+      "weight": 1.2419053559339213,
+      "flowEstimate": 7045902.7815
     },
     {
       "id": "XLV",
@@ -84,13 +84,13 @@
       "nameKo": "헬스케어 (XLV)",
       "category": "risk-equity",
       "price": 181.48,
-      "volume": 3405934,
-      "dollarVolume": 618108902.3199999,
+      "volume": 3405900,
+      "dollarVolume": 618102732,
       "change24h": 0.957,
       "marketCap": null,
       "highlight": false,
-      "weight": 1.17070772360503,
-      "flowEstimate": 5915302.1952024
+      "weight": 1.1384889168452084,
+      "flowEstimate": 5915243.14524
     },
     {
       "id": "BOTZ",
@@ -99,13 +99,13 @@
       "nameKo": "AI·로보틱스 (BOTZ)",
       "category": "risk-equity",
       "price": 31.89,
-      "volume": 589889,
-      "dollarVolume": 18811560.21,
+      "volume": 589900,
+      "dollarVolume": 18811911,
       "change24h": 1.82,
       "marketCap": null,
       "highlight": false,
-      "weight": 0.03562938302336028,
-      "flowEstimate": 342370.39582200005
+      "weight": 0.03464982610395332,
+      "flowEstimate": 342376.78020000004
     },
     {
       "id": "CARZ",
@@ -114,23 +114,23 @@
       "nameKo": "자동차 (CARZ)",
       "category": "risk-equity",
       "price": 88.335,
-      "volume": 225,
-      "dollarVolume": 19875.375,
+      "volume": 200,
+      "dollarVolume": 17667,
       "change24h": -0.356,
       "marketCap": null,
       "highlight": false,
-      "weight": 0.00003764426452152951,
-      "flowEstimate": -70.75633499999999
+      "weight": 0.00003254100435508882,
+      "flowEstimate": -62.89451999999999
     }
   ],
   "signal": {
     "kind": "OUTFLOW_WARNING",
     "label": "OUTFLOW WARNING",
     "summary": "SMH 모멘텀이 약하고 여타 자산 대비 상대 약세입니다. 반도체 자금 이탈 구간일 수 있습니다.",
-    "smhWeight": 3.821946774985032,
+    "smhWeight": 3.716775248650518,
     "smhWeightDeltaProxy": -1.2596666666666667,
-    "netFlowEstimate": -13540156.0582365,
-    "relativeVolumeRatio": 0.20765066943495342,
-    "riskVolumeChangeAvg": 1.0735481406373946
+    "netFlowEstimate": -13540062.734550001,
+    "relativeVolumeRatio": 0.2014564391221887,
+    "riskVolumeChangeAvg": 1.141530333092868
   }
 }
