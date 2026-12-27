@@ -1,7 +1,7 @@
 {
   "source": "yahoo-chart+yahoo-finance2+coingecko",
-  "fetchedAt": "2026-12-26T20:48:50.256Z",
-  "totalDollarVolume": 29339258139,
+  "fetchedAt": "2026-12-27T00:37:47.780Z",
+  "totalDollarVolume": 26516194180,
   "assets": [
     {
       "id": "CRYPTO",
@@ -9,13 +9,13 @@
       "name": "Bitcoin + Ethereum",
       "nameKo": "암호화폐 (BTC+ETH)",
       "category": "risk-crypto",
-      "price": 49410,
-      "volume": 23819191069,
-      "dollarVolume": 23819191069,
-      "change24h": 0.10902810114782786,
-      "marketCap": 1187551495622,
-      "weight": 81.18538974691285,
-      "flowEstimate": 25969611.7313037
+      "price": 49363,
+      "volume": 20996126959,
+      "dollarVolume": 20996126959,
+      "change24h": -0.8620454573471186,
+      "marketCap": 1186713110324,
+      "weight": 79.18227938923624,
+      "flowEstimate": -180996158.6688932
     },
     {
       "id": "SMH",
@@ -29,7 +29,7 @@
       "change24h": -0.671,
       "marketCap": null,
       "highlight": true,
-      "weight": 6.877791849541216,
+      "weight": 7.610040457925173,
       "flowEstimate": -13540062.734550001
     },
     {
@@ -44,7 +44,7 @@
       "change24h": -0.275,
       "marketCap": null,
       "highlight": false,
-      "weight": 4.144546884038716,
+      "weight": 4.585798779212289,
       "flowEstimate": -3343943.0997500005
     },
     {
@@ -59,7 +59,7 @@
       "change24h": 0.341,
       "marketCap": null,
       "highlight": false,
-      "weight": 3.323237661227491,
+      "weight": 3.677048332733246,
       "flowEstimate": 3324795.2711600005
     },
     {
@@ -74,7 +74,7 @@
       "change24h": 1.045,
       "marketCap": null,
       "highlight": false,
-      "weight": 2.2981121976759744,
+      "weight": 2.542782216116657,
       "flowEstimate": 7045902.7815
     },
     {
@@ -89,7 +89,7 @@
       "change24h": 0.957,
       "marketCap": null,
       "highlight": false,
-      "weight": 2.1067428803810495,
+      "weight": 2.331038639271271,
       "flowEstimate": 5915243.14524
     },
     {
@@ -104,7 +104,7 @@
       "change24h": 1.82,
       "marketCap": null,
       "highlight": false,
-      "weight": 0.06411856397620962,
+      "weight": 0.07094498883323534,
       "flowEstimate": 342376.78020000004
     },
     {
@@ -113,24 +113,24 @@
       "name": "First Trust S-Network Future Ve",
       "nameKo": "자동차 (CARZ)",
       "category": "risk-equity",
-      "price": 88.335,
+      "price": 89.09,
       "volume": 200,
-      "dollarVolume": 17667,
-      "change24h": -0.356,
+      "dollarVolume": 17818,
+      "change24h": 0.496,
       "marketCap": null,
       "highlight": false,
-      "weight": 0.0000602162464923258,
-      "flowEstimate": -62.89451999999999
+      "weight": 0.00006719667188679488,
+      "flowEstimate": 88.37728
     }
   ],
   "signal": {
     "kind": "OUTFLOW_WARNING",
     "label": "OUTFLOW WARNING",
     "summary": "SMH 모멘텀이 약하고 여타 자산 대비 상대 약세입니다. 반도체 자금 이탈 구간일 수 있습니다.",
-    "smhWeight": 6.877791849541216,
-    "smhWeightDeltaProxy": -1.2596666666666667,
+    "smhWeight": 7.610040457925173,
+    "smhWeightDeltaProxy": -1.4016666666666668,
     "netFlowEstimate": -13540062.734550001,
-    "relativeVolumeRatio": 0.4014849181195277,
-    "riskVolumeChangeAvg": 0.48400468352463805
+    "relativeVolumeRatio": 0.45229416760533625,
+    "riskVolumeChangeAvg": 0.46415909044214687
   }
 }
