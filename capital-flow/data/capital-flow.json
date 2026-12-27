@@ -1,7 +1,7 @@
 {
   "source": "yahoo-chart+yahoo-finance2+coingecko",
-  "fetchedAt": "2026-12-27T07:05:02.291Z",
-  "totalDollarVolume": 22003538523,
+  "fetchedAt": "2026-12-27T14:30:12.782Z",
+  "totalDollarVolume": 23833394802,
   "assets": [
     {
       "id": "CRYPTO",
@@ -9,13 +9,13 @@
       "name": "Bitcoin + Ethereum",
       "nameKo": "암호화폐 (BTC+ETH)",
       "category": "risk-crypto",
-      "price": 49364,
-      "volume": 16483471302,
-      "dollarVolume": 16483471302,
-      "change24h": 1.032037539587257,
-      "marketCap": 1187072961572,
-      "weight": 74.91282043008697,
-      "flowEstimate": 170115611.6637324
+      "price": 49740,
+      "volume": 18313327581,
+      "dollarVolume": 18313327581,
+      "change24h": 0.934355095412318,
+      "marketCap": 1196031740281,
+      "weight": 76.83893852781402,
+      "flowEstimate": 171111509.39262292
     },
     {
       "id": "SMH",
@@ -29,7 +29,7 @@
       "change24h": -0.671,
       "marketCap": null,
       "highlight": true,
-      "weight": 9.170766342380448,
+      "weight": 8.466662520232605,
       "flowEstimate": -13540062.734550001
     },
     {
@@ -44,7 +44,7 @@
       "change24h": -0.275,
       "marketCap": null,
       "highlight": false,
-      "weight": 5.526289818017013,
+      "weight": 5.1019979281254555,
       "flowEstimate": -3343943.0997500005
     },
     {
@@ -59,7 +59,7 @@
       "change24h": 0.341,
       "marketCap": null,
       "highlight": false,
-      "weight": 4.431165809902947,
+      "weight": 4.09095424340548,
       "flowEstimate": 3324795.2711600005
     },
     {
@@ -74,7 +74,7 @@
       "change24h": 1.045,
       "marketCap": null,
       "highlight": false,
-      "weight": 3.0642756359174532,
+      "weight": 2.8290097806101033,
       "flowEstimate": 7045902.7815
     },
     {
@@ -89,7 +89,7 @@
       "change24h": 0.957,
       "marketCap": null,
       "highlight": false,
-      "weight": 2.8091060506195658,
+      "weight": 2.593431347632152,
       "flowEstimate": 5915243.14524
     },
     {
@@ -104,7 +104,7 @@
       "change24h": 1.82,
       "marketCap": null,
       "highlight": false,
-      "weight": 0.08549493519115647,
+      "weight": 0.07893089153384637,
       "flowEstimate": 342376.78020000004
     },
     {
@@ -119,7 +119,7 @@
       "change24h": 0.496,
       "marketCap": null,
       "highlight": false,
-      "weight": 0.00008097788444969924,
+      "weight": 0.00007476064634529022,
       "flowEstimate": 88.37728
     }
   ],
@@ -127,10 +127,10 @@
     "kind": "OUTFLOW_WARNING",
     "label": "OUTFLOW WARNING",
     "summary": "SMH 모멘텀이 약하고 여타 자산 대비 상대 약세입니다. 반도체 자금 이탈 구간일 수 있습니다.",
-    "smhWeight": 9.170766342380448,
+    "smhWeight": 8.466662520232605,
     "smhWeightDeltaProxy": -1.4016666666666668,
     "netFlowEstimate": -13540062.734550001,
-    "relativeVolumeRatio": 0.5669942324634281,
-    "riskVolumeChangeAvg": 0.7798395899312096
+    "relativeVolumeRatio": 0.5141257530273963,
+    "riskVolumeChangeAvg": 0.7635591825687197
   }
 }
