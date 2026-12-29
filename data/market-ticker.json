@@ -1,23 +1,23 @@
 {
-  "savedAt": 1798506079137,
+  "savedAt": 1798531934313,
   "source": "pykrx+yahoo",
   "quotes": {
     "^KS11": {
       "symbol": "^KS11",
-      "regularMarketPrice": 5221.52,
-      "regularMarketChangePercent": 1.6039804712507524,
+      "regularMarketPrice": 5238.44,
+      "regularMarketChangePercent": 1.9332216404071432,
       "source": "pykrx"
     },
     "005930.KS": {
       "symbol": "005930.KS",
-      "regularMarketPrice": 180000.0,
-      "regularMarketChangePercent": 0.5025125628140703,
+      "regularMarketPrice": 180800.0,
+      "regularMarketChangePercent": 0.9491903964265772,
       "source": "pykrx"
     },
     "000660.KS": {
       "symbol": "000660.KS",
-      "regularMarketPrice": 1164000.0,
-      "regularMarketChangePercent": 4.021447721179625,
+      "regularMarketPrice": 1163000.0,
+      "regularMarketChangePercent": 3.932082216264522,
       "source": "pykrx"
     },
     "^IXIC": {
@@ -28,8 +28,8 @@
     },
     "KRW=X": {
       "symbol": "KRW=X",
-      "regularMarketPrice": 1334.89,
-      "regularMarketChangePercent": -0.2496,
+      "regularMarketPrice": 1328.75,
+      "regularMarketChangePercent": -0.7089,
       "source": "yahoo"
     }
   }

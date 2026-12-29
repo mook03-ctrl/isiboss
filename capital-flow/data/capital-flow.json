@@ -1,7 +1,7 @@
 {
   "source": "yahoo-chart+yahoo-finance2+coingecko",
-  "fetchedAt": "2026-12-29T01:02:07.066Z",
-  "totalDollarVolume": 36286606894,
+  "fetchedAt": "2026-12-29T08:13:02.585Z",
+  "totalDollarVolume": 36153915730,
   "assets": [
     {
       "id": "CRYPTO",
@@ -9,13 +9,13 @@
       "name": "Bitcoin + Ethereum",
       "nameKo": "암호화폐 (BTC+ETH)",
       "category": "risk-crypto",
-      "price": 48909,
-      "volume": 30764175487,
-      "dollarVolume": 30764175487,
-      "change24h": -0.50590847023322,
-      "marketCap": 1176179541734,
-      "weight": 84.78107522389166,
-      "flowEstimate": -155638569.58614498
+      "price": 48325,
+      "volume": 27645446097,
+      "dollarVolume": 27645446097,
+      "change24h": 0.8333965864440047,
+      "marketCap": 1161703168012,
+      "weight": 76.46598034762859,
+      "flowEstimate": 230396204.07961535
     },
     {
       "id": "SMH",
@@ -24,28 +24,13 @@
       "nameKo": "반도체 (SMH)",
       "category": "risk-equity",
       "price": 451.88,
-      "volume": 4497700,
-      "dollarVolume": 2032420676,
+      "volume": 6491500,
+      "dollarVolume": 2933379020,
       "change24h": 0.72,
       "marketCap": null,
       "highlight": true,
-      "weight": 5.601021561307959,
-      "flowEstimate": 14633428.8672
-    },
-    {
-      "id": "TLT",
-      "symbol": "TLT",
-      "name": "iShares 20+ Year Treasury Bond ",
-      "nameKo": "미 국채 (TLT)",
-      "category": "safe",
-      "price": 79.67,
-      "volume": 15262700,
-      "dollarVolume": 1215979309,
-      "change24h": -0.2753778837516698,
-      "marketCap": null,
-      "highlight": false,
-      "weight": 3.351041646170181,
-      "flowEstimate": -3348538.0879823784
+      "weight": 8.113585930516301,
+      "flowEstimate": 21120328.944
     },
     {
       "id": "GLD",
@@ -54,13 +39,28 @@
       "nameKo": "금 (GLD)",
       "category": "safe",
       "price": 329.02,
-      "volume": 2932900,
-      "dollarVolume": 964982758,
+      "volume": 5861800,
+      "dollarVolume": 1928649436,
       "change24h": -1.029,
       "marketCap": null,
       "highlight": false,
-      "weight": 2.659335883398787,
-      "flowEstimate": -9929672.57982
+      "weight": 5.334552003725656,
+      "flowEstimate": -19845802.696439996
+    },
+    {
+      "id": "TLT",
+      "symbol": "TLT",
+      "name": "iShares 20+ Year Treasury Bond ",
+      "nameKo": "미 국채 (TLT)",
+      "category": "safe",
+      "price": 79.67,
+      "volume": 21284900,
+      "dollarVolume": 1695767983,
+      "change24h": 0.0000022982988970608913,
+      "marketCap": null,
+      "highlight": false,
+      "weight": 4.690413054187865,
+      "flowEstimate": 38.97381685000072
     },
     {
       "id": "XLF",
@@ -69,13 +69,13 @@
       "nameKo": "금융 (XLF)",
       "category": "risk-equity",
       "price": 55.98,
-      "volume": 12018700,
-      "dollarVolume": 672806826,
+      "volume": 18010700,
+      "dollarVolume": 1008238986,
       "change24h": -0.214,
       "marketCap": null,
       "highlight": false,
-      "weight": 1.8541464291918923,
-      "flowEstimate": -1439806.60764
+      "weight": 2.7887407647060973,
+      "flowEstimate": -2157631.43004
     },
     {
       "id": "XLV",
@@ -84,13 +84,13 @@
       "nameKo": "헬스케어 (XLV)",
       "category": "risk-equity",
       "price": 181.35,
-      "volume": 3405900,
-      "dollarVolume": 617659965,
+      "volume": 5053900,
+      "dollarVolume": 916524765,
       "change24h": -0.072,
       "marketCap": null,
       "highlight": false,
-      "weight": 1.7021706295226247,
-      "flowEstimate": -444715.1748
+      "weight": 2.535063620341077,
+      "flowEstimate": -659897.8308
     },
     {
       "id": "BOTZ",
@@ -99,13 +99,13 @@
       "nameKo": "AI·로보틱스 (BOTZ)",
       "category": "risk-equity",
       "price": 31.47,
-      "volume": 589900,
-      "dollarVolume": 18564153,
+      "volume": 792900,
+      "dollarVolume": 24952563,
       "change24h": -1.317,
       "marketCap": null,
       "highlight": false,
-      "weight": 0.051159793072494714,
-      "flowEstimate": -244489.89500999998
+      "weight": 0.0690175946261188,
+      "flowEstimate": -328625.25471
     },
     {
       "id": "CARZ",
@@ -114,23 +114,23 @@
       "nameKo": "자동차 (CARZ)",
       "category": "risk-equity",
       "price": 88.6,
-      "volume": 200,
-      "dollarVolume": 17720,
+      "volume": 10800,
+      "dollarVolume": 956879.9999999999,
       "change24h": -0.55,
       "marketCap": null,
       "highlight": false,
-      "weight": 0.00004883344439385983,
-      "flowEstimate": -97.46000000000001
+      "weight": 0.002646684268299034,
+      "flowEstimate": -5262.84
     }
   ],
   "signal": {
     "kind": "NEUTRAL",
     "label": "NEUTRAL / CONSOLIDATION",
     "summary": "위험 자산과 반도체 간 자금 흐름이 균형을 이루는 구간입니다. 추세 확인 후 분할 대응하세요.",
-    "smhWeight": 5.601021561307959,
-    "smhWeightDeltaProxy": 1.2962296472919448,
-    "netFlowEstimate": 14633428.8672,
-    "relativeVolumeRatio": 0.3168407183561295,
-    "riskVolumeChangeAvg": -0.3231514117055367
+    "smhWeight": 8.113585930516301,
+    "smhWeightDeltaProxy": 1.250332950283517,
+    "netFlowEstimate": 21120328.944,
+    "relativeVolumeRatio": 0.4955681843213855,
+    "riskVolumeChangeAvg": -0.09993390225933256
   }
 }
