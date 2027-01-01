@@ -1,7 +1,7 @@
 {
   "source": "yahoo-chart+yahoo-finance2+coingecko",
-  "fetchedAt": "2026-12-31T18:38:48.601Z",
-  "totalDollarVolume": 50208112237.75,
+  "fetchedAt": "2027-01-01T00:19:55.388Z",
+  "totalDollarVolume": 51840716990.507996,
   "assets": [
     {
       "id": "CRYPTO",
@@ -9,13 +9,13 @@
       "name": "Bitcoin + Ethereum",
       "nameKo": "암호화폐 (BTC+ETH)",
       "category": "risk-crypto",
-      "price": 49044,
-      "volume": 43590249596,
-      "dollarVolume": 43590249596,
-      "change24h": 1.1903803409746327,
-      "marketCap": 1180187463459,
-      "weight": 86.81913669565489,
-      "flowEstimate": 518889761.77255833
+      "price": 49387,
+      "volume": 39950984446,
+      "dollarVolume": 39950984446,
+      "change24h": -0.9944956230537879,
+      "marketCap": 1189814608771,
+      "weight": 77.06487634674305,
+      "flowEstimate": -397310791.6823696
     },
     {
       "id": "TLT",
@@ -23,14 +23,14 @@
       "name": "iShares 20+ Year Treasury Bond ",
       "nameKo": "미 국채 (TLT)",
       "category": "safe",
-      "price": 77.965,
-      "volume": 32481829,
-      "dollarVolume": 2532445797.985,
-      "change24h": -1.522,
+      "price": 77.79,
+      "volume": 55385834,
+      "dollarVolume": 4308464026.860001,
+      "change24h": -1.743,
       "marketCap": null,
       "highlight": false,
-      "weight": 5.043897659392437,
-      "flowEstimate": -38543825.0453317
+      "weight": 8.310965351132928,
+      "flowEstimate": -75096527.98816982
     },
     {
       "id": "SMH",
@@ -38,14 +38,14 @@
       "name": "VanEck Semiconductor ETF",
       "nameKo": "반도체 (SMH)",
       "category": "risk-equity",
-      "price": 429.335,
-      "volume": 3508301,
-      "dollarVolume": 1506236409.835,
-      "change24h": -1.785,
+      "price": 431.04,
+      "volume": 6461968,
+      "dollarVolume": 2785366686.7200003,
+      "change24h": -1.395,
       "marketCap": null,
       "highlight": true,
-      "weight": 2.999986143080889,
-      "flowEstimate": -26886319.915554747
+      "weight": 5.372932413782007,
+      "flowEstimate": -38855865.27974401
     },
     {
       "id": "GLD",
@@ -53,14 +53,14 @@
       "name": "SPDR Gold Shares",
       "nameKo": "금 (GLD)",
       "category": "safe",
-      "price": 328.22,
-      "volume": 4132775,
-      "dollarVolume": 1356459410.5,
-      "change24h": 1.859,
+      "price": 326.88,
+      "volume": 6111745,
+      "dollarVolume": 1997807205.6,
+      "change24h": 1.443,
       "marketCap": null,
       "highlight": false,
-      "weight": 2.701673793423602,
-      "flowEstimate": 25216580.441195
+      "weight": 3.85374146342497,
+      "flowEstimate": 28828357.976808
     },
     {
       "id": "XLF",
@@ -68,14 +68,14 @@
       "name": "State Street Financial Select S",
       "nameKo": "금융 (XLF)",
       "category": "risk-equity",
-      "price": 54.83,
-      "volume": 11038781,
-      "dollarVolume": 605256362.23,
-      "change24h": -1.082,
+      "price": 54.9,
+      "volume": 25987359,
+      "dollarVolume": 1426706009.1,
+      "change24h": -0.956,
       "marketCap": null,
       "highlight": false,
-      "weight": 1.2054951585591094,
-      "flowEstimate": -6548873.839328601
+      "weight": 2.752095441429232,
+      "flowEstimate": -13639309.446995998
     },
     {
       "id": "XLV",
@@ -83,14 +83,14 @@
       "name": "State Street Health Care Select",
       "nameKo": "헬스케어 (XLV)",
       "category": "risk-equity",
-      "price": 179.26,
-      "volume": 3304456,
-      "dollarVolume": 592356782.56,
-      "change24h": -0.797,
+      "price": 179.66,
+      "volume": 7423950,
+      "dollarVolume": 1333786857,
+      "change24h": -0.576,
       "marketCap": null,
       "highlight": false,
-      "weight": 1.1798029365354714,
-      "flowEstimate": -4721083.557003199
+      "weight": 2.5728557289132703,
+      "flowEstimate": -7682612.29632
     },
     {
       "id": "BOTZ",
@@ -98,14 +98,14 @@
       "name": "Global X Robotics & Artificial ",
       "nameKo": "AI·로보틱스 (BOTZ)",
       "category": "risk-equity",
-      "price": 30.67,
-      "volume": 817816,
-      "dollarVolume": 25082416.720000003,
-      "change24h": -0.712,
+      "price": 30.86,
+      "volume": 1217577,
+      "dollarVolume": 37574426.22,
+      "change24h": -0.097,
       "marketCap": null,
       "highlight": false,
-      "weight": 0.04995690059253268,
-      "flowEstimate": -178586.8070464
+      "weight": 0.07248052959390947,
+      "flowEstimate": -36447.1934334
     },
     {
       "id": "CARZ",
@@ -113,24 +113,24 @@
       "name": "First Trust S-Network Future Ve",
       "nameKo": "자동차 (CARZ)",
       "category": "risk-equity",
-      "price": 86.02,
-      "volume": 296,
-      "dollarVolume": 25461.92,
-      "change24h": -2.361,
+      "price": 86.224,
+      "volume": 317,
+      "dollarVolume": 27333.008,
+      "change24h": -2.13,
       "marketCap": null,
       "highlight": false,
-      "weight": 0.000050712761076199016,
-      "flowEstimate": -601.1559312
+      "weight": 0.000052724980646013556,
+      "flowEstimate": -582.1930704
     }
   ],
   "signal": {
     "kind": "OUTFLOW_WARNING",
     "label": "OUTFLOW WARNING",
     "summary": "SMH 모멘텀이 약하고 여타 자산 대비 상대 약세입니다. 반도체 자금 이탈 구간일 수 있습니다.",
-    "smhWeight": 2.999986143080889,
-    "smhWeightDeltaProxy": -1.0158333333333331,
-    "netFlowEstimate": -26886319.915554747,
-    "relativeVolumeRatio": 0.1680580855291399,
-    "riskVolumeChangeAvg": -0.9244366098375613
+    "smhWeight": 5.372932413782007,
+    "smhWeightDeltaProxy": -0.7185000000000001,
+    "netFlowEstimate": -38855865.27974401,
+    "relativeVolumeRatio": 0.3257808995221324,
+    "riskVolumeChangeAvg": -1.0247492705089647
   }
 }
